@@ -3,37 +3,39 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Inkloop Rune · Games drawn in code</title>
+    <title>Inkloop Rune · Gothic Storybook</title>
     <meta
       name="description"
-      content="See four illustrated editions of a little dragon, play three hand-inked games and explore the colored-pencil drawing tools behind Inkloop Rune."
+      content="Rune · Gothic Storybook. Explore lettering, illustration, animated characters and playable examples."
     />
     <meta name="theme-color" content="#faf4e6" />
+    <link rel="canonical" href="https://kevintngo.github.io/inkloop/rune/" />
+    <meta property="og:image" content="https://kevintngo.github.io/inkloop/rune/media/cover.webp" />
     <link rel="icon" href="./nib.svg" />
     <link rel="stylesheet" href="./site.css" />
   </head>
   <body id="top">
-    <a class="skip" href="#games">Skip to games</a>
+    <a class="skip" href="#illustrations">Skip to illustrations</a>
     <header class="mast wrap">
-      <a class="brand" href="#top"><img src="./nib.svg" alt="" width="36" height="40" />Inkloop</a>
+      <a class="brand" href="https://kevintngo.github.io/inkloop/" aria-label="Inkloop collection"
+        ><img src="./nib.svg" alt="" width="36" height="40" />Inkloop</a
+      >
       <nav aria-label="Gallery">
+        <a href="#illustrations">Art</a>
         <a href="#games">Games</a>
-        <a href="#process">Drawing process</a>
+        <a href="#process">Process</a>
+        <a href="#install">Install</a>
       </nav>
     </header>
     <main>
       <section class="hero wrap" aria-labelledby="name">
         <div class="intro">
-          <div class="kicker">Game art skill</div>
           <h1 id="name">
             <span class="sr">Inkloop Rune</span
             ><canvas id="lettering" width="1020" height="414" aria-hidden="true"></canvas>
           </h1>
-          <p>
-            Give your game the look of an illustrated storybook. Rune teaches coding agents to draw in
-            ink and colored pencil.
-          </p>
-          <a class="action" href="#games">Play the games <span aria-hidden="true">↓</span></a>
+          <p>Gothic Storybook</p>
+          <a class="action" href="#install">Install Rune <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="plate" aria-label="The little guardian">
           <canvas
@@ -58,10 +60,17 @@
           </figcaption>
         </figure>
       </section>
+      <section id="illustrations" class="wrap ruled" aria-labelledby="illustrations-title">
+        <div class="section-head">
+          <h2 id="illustrations-title">Illustrations</h2>
+          <p>Select a piece to save a transparent PNG.</p>
+        </div>
+        <div class="studies"></div>
+      </section>
       <section id="games" class="wrap ruled" aria-labelledby="games-title">
         <div class="section-head">
-          <h2 id="games-title">The game shelf</h2>
-          <p>Three short games drawn with Rune</p>
+          <h2 id="games-title">Games</h2>
+          <p>Three short games to play</p>
         </div>
         <div class="shelf">
           <a href="./bellpath.html" data-game>
@@ -133,8 +142,21 @@
           <p>Rune draws every detail in the browser, down to the fibers in the paper.</p>
         </div>
       </section>
+      <section class="wrap ruled install" id="install" aria-labelledby="install-title">
+        <div>
+          <h2 id="install-title">Install Rune</h2>
+          <p>Run this in your project, then ask your coding agent to use <strong>$rune</strong>.</p>
+        </div>
+        <div class="command">
+          <code>npx skills add kevintngo/inkloop <span>--skill</span> rune</code>
+          <button type="button" aria-label="Copy install command for Rune">Copy</button>
+        </div>
+      </section>
     </main>
-    <footer class="wrap ruled"><span>Inkloop Rune</span><a href="#top">Back to top ↑</a></footer>
+    <footer class="wrap ruled">
+      <a href="https://github.com/kevintngo/inkloop">Inkloop on GitHub ↗</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
     <dialog id="play" aria-label="Game player">
       <form method="dialog"><button autofocus>← Back to gallery</button></form>
       <iframe title="Game" src="about:blank"></iframe>
